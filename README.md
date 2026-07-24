@@ -12,11 +12,12 @@
 
 #index page
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/72f1dc78-85d2-4e9d-8970-1264003bcd5e" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/618bcb09-e6da-44b9-9a0a-a4febbb460f4" />
 
 
 #result page
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a3df5579-895a-4590-b62d-1d4856a18adb" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/07d1e17d-2531-4135-b0f2-936e8fc1520c" />
+
 
 
